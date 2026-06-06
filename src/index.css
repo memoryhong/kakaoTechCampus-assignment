@@ -1,0 +1,14 @@
+@import "tailwindcss";
+
+/* Tailwind v4는 @theme에 변수를 등록하면 bg-brand, text-brand 같은 유틸이 생성됩니다.
+   원본의 --main-color 계열을 그대로 옮겼습니다. */
+@theme {
+  --color-brand: #672be0;
+  --color-brand-dark: #5622bd;
+  --color-brand-light: #efe9fc;
+}
+
+body {
+  background-color: #f7f7fb;
+  font-family: "Segoe UI", "Apple SD Gothic Neo", sans-serif;
+}
