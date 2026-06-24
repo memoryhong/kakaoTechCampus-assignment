@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+/* Tailwind v4: @theme에 변수를 등록하면 bg-brand, text-brand 같은 유틸이 생성됨.
+   2차 과제(hw_02)의 브랜드 색상을 그대로 가져옴. */
+@theme {
+  --color-brand: #672be0;
+  --color-brand-dark: #5622bd;
+  --color-brand-light: #efe9fc;
+}
+
+body {
+  background-color: #f7f7fb;
+  color: #171717;
+  font-family: "Apple SD Gothic Neo", "Segoe UI", sans-serif;
+}
